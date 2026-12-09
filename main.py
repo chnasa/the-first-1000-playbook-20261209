@@ -1,6 +1,6 @@
 """The First $1,000 Playbook — make.fun entry.
 
-Writes one short playbook (806 characters) to /output/entry.txt.
+Writes one short playbook (874 characters) to /output/entry.txt.
 Deterministic: fixed text, no network, no randomness, no clock.
 """
 
@@ -14,9 +14,10 @@ TEXT = (
     "2, with a 40-second demo video the agent scripted from their own menu. "
     "Price is $260 setup, paid before install. Target 5 installs, expect 1 to "
     "drop out, so 4 pay. That is 4 x $260 = $1,040. Card fees take about $30, "
-    "leaving $1,010. Days 3 to 7 you install one bot a day, each taking 90 "
+    "leaving $1,010. Days 3 to 6 you install one bot a day, each taking 90 "
     "minutes because the agent writes the answers and you test them with two "
-    "fake bookings before handover. Cost to start: $0, free chatbot trial and "
+    "fake bookings before handover. Day 7 you follow up with every salon and "
+    "ask each for one referral. Cost to start: $0, free chatbot trial and "
     "Calendar. First action today: build the demo bot for one salon and DM it "
     "before noon."
 )
